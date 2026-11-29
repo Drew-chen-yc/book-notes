@@ -29,7 +29,7 @@
     var off = Math.round(b.price / b.list * 100);
     var tag = off === 66 ? '66 折' : off <= 30 ? '省 ' + (b.list - b.price) + ' 元' : (off % 10 ? off : off / 10) + ' 折';
     return '<a class="deal"' + attrs(b, list) + '>' +
-      '<img class="deal-cover" src="' + esc(cover(b.pid)) + '" alt="《' + esc(b.short || b.title) + '》書封" width="96" height="' + (b.pid.charAt(0) === 'E' ? 136 : 96) + '" loading="lazy" referrerpolicy="no-referrer">' +
+      '<img class="deal-cover" src="' + esc(cover(b.pid)) + '" alt="《' + esc(b.short || b.title) + '》書封" width="96" height="' + (b.pid.charAt(0) === 'E' ? 136 : 96) + '" decoding="async" referrerpolicy="no-referrer">' +
       '<span class="deal-body"><span class="deal-kind">' + kind + '</span><b class="deal-title">' + esc(b.title) + '</b>' +
       (b.author ? '<span class="deal-sub">' + esc(b.author) + '</span>' : '') +
       '<span class="deal-price"><b>' + b.price + '</b> 元<s>' + b.list + ' 元</s><em>' + tag + '</em></span>' +
