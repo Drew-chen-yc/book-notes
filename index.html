@@ -21,6 +21,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap">
   <link rel="stylesheet" href="assets/style.css?v=20261106b">
+  <link rel="stylesheet" href="assets/deals.css?v=20261129a">
 </head>
 <body>
   <header class="site-header"><div class="wrap">
@@ -45,6 +46,10 @@
         <a class="door" href="lists.html"><span class="door-ico" aria-hidden="true"><img src="assets/stamp-lists.svg" alt="" width="96" height="96"></span><b>書單</b><small><span data-count="lists">36</span> 份，依主題整理</small></a>
         <a class="door" href="books.html"><span class="door-ico" aria-hidden="true"><img src="assets/stamp-books.svg" alt="" width="96" height="96"></span><b>全部的書</b><small>一頁看完所有評分的總表</small></a>
       </div>
+    </section>
+    <section class="start deals" id="home-deals-sec" aria-labelledby="deals-h" hidden>
+      <div class="sec-head"><h2 id="deals-h">今日特價</h2><span class="deals-note" id="deals-note"></span></div>
+      <div id="home-deals"></div>
     </section>
     <!-- 下面「最新心得」與「書單」的卡片、導覽列的下拉選單、頁尾的網站地圖和各處篇數都由 build/seo-build.js 寫入，不要手改；改完資料後跑 node build/run.js -->
     <section class="start" id="home-news-sec" aria-labelledby="news-h">
@@ -89,6 +94,8 @@
     <p class="copyright">© 2026 折角 Dogeared · <a href="about.html#privacy">隱私說明</a> · <a href="about.html#contact">聯絡</a> · <a href="https://www.threads.com/@dogeared2026" target="_blank" rel="noopener" style="white-space:nowrap">Threads @dogeared2026</a></p>
   </div></footer>
   <script src="data/reviews.js"></script>
+  <script src="data/deals.js"></script>
+  <script src="assets/deals.js?v=20261129a"></script>
   <script src="assets/app.js?v=20261106c"></script>
 </body>
 </html>
