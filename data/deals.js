@@ -7,7 +7,7 @@
  * 欄位：date（YYYY-MM-DD）、pid（博客來商品編號）、title（完整書名）、short（清單用的短書名）、author、list（定價）、price（特價）
  * 推廣連結格式與 data/reviews.js 的 STORES 相同。今天兩種都沒有資料時，整個區塊不顯示。 */
 window.DEALS = {
-  "updated": "2026-12-07T19:45+08:00",
+  "updated": "2026-12-08T07:38+08:00",
   "daily66": [
     { "date": "2026-12-07", "pid": "0011060758", "title": "情緒過勞：如何自我修復，在職場帶人又帶心", "short": "情緒過勞", "author": "迪娜．鄧翰．史密斯、艾莉西亞．格蘭迪", "list": 450, "price": 297 },
     { "date": "2026-12-08", "pid": "0011068182", "title": "山雨小學1-5套書", "short": "山雨小學1-5套書", "author": "賴曉妍、賴馬", "list": 1910, "price": 1260 },
@@ -18,6 +18,6 @@ window.DEALS = {
     { "date": "2026-12-13", "pid": "0011066089", "title": "零基礎學Vibe Coding-Codex: 不懂程式，也能用AI從想法做到作品", "short": "零基礎學Vibe Coding-Codex", "author": "洪錦魁", "list": 780, "price": 514 }
   ],
   "ebook": [
-    { "date": "2026-12-07", "pid": "E050199140", "title": "一如既往：不變的人性法則與致富心態", "short": "一如既往", "author": "摩根．豪瑟", "list": 450, "price": 99 }
+    { "date": "2026-12-08", "pid": "E050162950", "title": "平靜的力量：正念研究經典，科學實證持續練心即可重塑大腦迴路，提升內心素質，脫離耗損身心的負面情緒", "short": "平靜的力量", "author": "丹尼爾．高曼、理查．戴維森", "list": 480, "price": 99 }
   ]
 };
