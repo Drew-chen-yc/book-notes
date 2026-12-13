@@ -7,7 +7,7 @@
  * 欄位：date（YYYY-MM-DD）、pid（博客來商品編號）、title（完整書名）、short（清單用的短書名）、author、list（定價）、price（特價）
  * 推廣連結格式與 data/reviews.js 的 STORES 相同。今天兩種都沒有資料時，整個區塊不顯示。 */
 window.DEALS = {
-  "updated": "2026-12-13T18:00+08:00",
+  "updated": "2026-12-13T19:46+08:00",
   "daily66": [
     { "date": "2026-12-13", "pid": "0011066089", "title": "零基礎學Vibe Coding-Codex: 不懂程式，也能用AI從想法做到作品", "short": "零基礎學Vibe Coding-Codex", "author": "洪錦魁", "list": 780, "price": 514 },
     { "date": "2026-12-14", "pid": "0011052914", "title": "不盯盤、不看線圖，50萬滾出50億：一位癌末醫師寫給女兒的最後一堂投資課", "short": "不盯盤、不看線圖，50萬滾出50億", "author": "太將（たーちゃん）", "list": 500, "price": 330 },
